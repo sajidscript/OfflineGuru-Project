@@ -1,0 +1,6 @@
+{
+  "source_language": "en",
+  "target_language": "bn",
+  "family": "marian",
+  "source_repo": "shhossain/opus-mt-en-to-bn"
+}

@@ -6,8 +6,6 @@ __pycache__/
 .ruff_cache/
 
 # Runtime data: sessions, audio cache, demo/eval artifacts
-data/
-models/
 
 # Local config overrides
 config/local.toml
